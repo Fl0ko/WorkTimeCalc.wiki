@@ -4,8 +4,9 @@ To use the WorkTimeCalc in your terminal you first need to download main.c to `/
 You also need to create a bash script in the same directory to make a terminal command.
 First use `sudo nano wtc` to create a file.
 In this file you want to write: 
-`#!/bin/bash
-./wtc.exe`
+`#!/bin/bash`
+
+`./wtc.exe`
 Now you still need to make it executable with the following two commands:
 
 `sudo chown root: /usr/local/bin/wtc`
