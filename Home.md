@@ -9,6 +9,7 @@ In this file you want to write:
 Now you still need to make it executable with the following two commands:
 
 `sudo chown root: /usr/local/bin/wtc`
+
 `sudo chmod 755 /usr/local/bin/wtc`
 
 Now you should be able to use `wtc` as a command!
